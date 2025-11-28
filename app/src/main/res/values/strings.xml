@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">qrgenerator</string>
+    <string name="generate_button_text">Button</string>
+    <string name="image_description">QR код бейнесі</string>
+
+</resources>
